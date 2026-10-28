@@ -25,7 +25,7 @@
 | Código | Descripción | Usuario Funcional |
 |---|---|---|
 | RNF01 | El programa se desarrolla en lenguaje Java con JDK 17 utilizando el entorno de desarrollo IntelliJ IDEA | @Vinni |
-| RNF02 | El proyecto se construye con Maven 3.9, manteniendo la estructura estándar (src/main/java y src/test/java), y se compila, prueba y empaqueta con el comando mvn clean verify | @Vinni |
+| RNF02 | El proyecto se construye con Maven 3.9, manteniendo la estructura estándar (src/main/java y src/test/java). | @Vinni |
 | RNF03 | El programa se diseña aplicando los principios SOLID, de manera que las capas superiores dependan de interfaces y no de implementaciones concretas | @Vinni |
 | RNF04 | El programa se organiza por capas (vista, controlador, servicio, modelo, DTO y DAO), y cada clase tiene una única responsabilidad | @Vinni |
 | RNF05 | El programa almacena la información en una base de datos H2 embebida en modo archivo, accedida mediante JDBC | @Vinni |
