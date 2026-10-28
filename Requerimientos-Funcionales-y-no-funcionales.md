@@ -33,12 +33,11 @@
 | RNF07 | La vista solo recibe objetos DTO y nunca entidades del modelo. La conversión entre entidades y DTO se realiza en clases Mapper | @Vinni |
 | RNF08 | Las consultas a la base de datos se realizan con PreparedStatement, sin concatenar valores en las sentencias SQL | @Vinni |
 | RNF09 | Las tablas de la base de datos se crean automáticamente al iniciar el programa a partir del archivo schema.sql, y la configuración de conexión se encuentra en el archivo database.properties | @Vinni |
-| RNF10 | El programa cuenta con pruebas unitarias realizadas únicamente con JUnit 5, sin librerías adicionales de pruebas, utilizando clases de prueba propias (dobles de prueba) para reemplazar dependencias | @Vinni |
+| RNF10 | El programa cuenta con pruebas unitarias realizadas únicamente con JUnit 5.| @Vinni |
 | RNF11 | Las pruebas de los DAO se ejecutan sobre una base de datos H2 en memoria para no afectar los datos reales del juego | @Vinni |
 | RNF12 | Las pruebas unitarias cubren como mínimo el 80 % de las líneas de código de los paquetes de modelo y servicio | @Vinni |
 | RNF13 | El barajado de las cartas se puede reemplazar por un orden fijo para que las pruebas sean repetibles | @Vinni |
-| RNF14 | Cada decisión de un bot se toma en menos de 1 segundo y la evaluación de las manos de los 4 jugadores en menos de 50 milisegundos | @Vinni |
+| RNF14 | Cada decisión de un bot se toma en menos de 3 segundos y la evaluación de las manos de los 4 jugadores en menos de 50 milisegundos | @Vinni |
 | RNF15 | El programa permite agregar nuevas estrategias de bots o una nueva interfaz gráfica sin modificar la lógica principal del juego | @Vinni |
 | RNF16 | Un error de conexión o escritura en la base de datos no detiene la partida; el programa informa el error al usuario | @Vinni |
-| RNF17 | El programa funciona por consola, mostrando la información de la mesa de forma clara y validando cada dato que ingresa el usuario | @Vinni |
-| RNF18 | El código fuente y la documentación (requerimientos y diagramas UML) se gestionan en un repositorio de GitHub con control de versiones | @Vinni |
+
