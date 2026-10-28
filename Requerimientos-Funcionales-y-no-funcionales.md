@@ -30,14 +30,13 @@
 | RNF04 | El programa se organiza por capas (vista, controlador, servicio, modelo, DTO y DAO), y cada clase tiene una única responsabilidad | @Vinni |
 | RNF05 | El programa almacena la información en una base de datos H2 embebida en modo archivo, accedida mediante JDBC | @Vinni |
 | RNF06 | El acceso a la base de datos se realiza únicamente por medio del patrón DAO, y los DAO solo reciben y devuelven objetos DTO | @Vinni |
-| RNF07 | La vista solo recibe objetos DTO y nunca entidades del modelo. La conversión entre entidades y DTO se realiza en clases Mapper | @Vinni |
-| RNF08 | Las consultas a la base de datos se realizan con PreparedStatement, sin concatenar valores en las sentencias SQL | @Vinni |
-| RNF09 | Las tablas de la base de datos se crean automáticamente al iniciar el programa a partir del archivo schema.sql, y la configuración de conexión se encuentra en el archivo database.properties | @Vinni |
-| RNF10 | El programa cuenta con pruebas unitarias realizadas únicamente con JUnit 5.| @Vinni |
-| RNF11 | Las pruebas de los DAO se ejecutan sobre una base de datos H2 en memoria para no afectar los datos reales del juego | @Vinni |
-| RNF12 | Las pruebas unitarias cubren como mínimo el 80 % de las líneas de código de los paquetes de modelo y servicio | @Vinni |
-| RNF13 | El barajado de las cartas se puede reemplazar por un orden fijo para que las pruebas sean repetibles | @Vinni |
-| RNF14 | Cada decisión de un bot se toma en menos de 3 segundos y la evaluación de las manos de los 4 jugadores en menos de 50 milisegundos | @Vinni |
-| RNF15 | El programa permite agregar nuevas estrategias de bots o una nueva interfaz gráfica sin modificar la lógica principal del juego | @Vinni |
-| RNF16 | Un error de conexión o escritura en la base de datos no detiene la partida; el programa informa el error al usuario | @Vinni |
+| RNF07 | Las consultas a la base de datos se realizan con PreparedStatement, sin concatenar valores en las sentencias SQL | @Vinni |
+| RNF08 | Las tablas de la base de datos se crean automáticamente al iniciar el programa a partir del archivo schema.sql, y la configuración de conexión se encuentra en el archivo database.properties | @Vinni |
+| RNF9 | El programa cuenta con pruebas unitarias realizadas únicamente con JUnit 5.| @Vinni |
+| RNF10 | Las pruebas de los DAO se ejecutan sobre una base de datos H2 en memoria para no afectar los datos reales del juego | @Vinni |
+| RNF11 | Las pruebas unitarias cubren como mínimo el 80 % de las líneas de código de los paquetes de modelo y servicio | @Vinni |
+| RNF12 | El barajado de las cartas se puede reemplazar por un orden fijo para que las pruebas sean repetibles | @Vinni |
+| RNF13 | Cada decisión de un bot se toma en menos de 3 segundos y la evaluación de las manos de los 4 jugadores en menos de 50 milisegundos | @Vinni |
+| RNF14 | El programa permite agregar nuevas estrategias de bots o una nueva interfaz gráfica sin modificar la lógica principal del juego | @Vinni |
+| RNF15 | Un error de conexión o escritura en la base de datos no detiene la partida; el programa informa el error al usuario | @Vinni |
 
