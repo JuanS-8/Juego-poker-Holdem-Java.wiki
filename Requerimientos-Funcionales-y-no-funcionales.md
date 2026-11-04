@@ -13,7 +13,7 @@
 | RQ09 | El programa evalúa la mejor mano de 5 cartas de cada jugador combinando sus 2 cartas propias con las 5 comunitarias, según el ranking oficial del póker (de carta alta a escalera real) | @Valerie-23, @JuanS-8 |
 | RQ10 | El programa determina el ganador de la mano y le entrega el bote. Si hay empate, divide el bote en partes iguales, y si un jugador va all-in, calcula los botes secundarios | @Valerie-23, @JuanS-8 |
 | RQ11 | El programa otorga el bote sin mostrar cartas cuando todos los jugadores excepto uno se retiran de la mano | @Valerie-23, @JuanS-8 |
-| RQ12 | El programa muestra en pantalla las cartas del jugador humano, las cartas comunitarias, las fichas y la apuesta de cada jugador, el valor del bote y la fase actual, ocultando las cartas de los bots hasta el final de la mano | @Valerie-23, @JuanS-8 |
+| RQ12 | El programa muestra en una ventana gráfica la mesa con las cartas del jugador humano, las cartas comunitarias, las fichas y la apuesta de cada jugador, el valor del bote y la fase actual, ocultando las cartas de los bots hasta el final de la mano | @Valerie-23, @JuanS-8 |
 | RQ13 | El programa elimina de la mesa a los jugadores que se quedan sin fichas y finaliza la partida cuando queda un solo jugador o cuando el jugador humano es eliminado | @Valerie-23, @JuanS-8 |
 | RQ14 | El programa permite registrar y consultar los jugadores en la base de datos H2 con su nombre, fichas, manos jugadas y manos ganadas | @Valerie-23, @JuanS-8 |
 | RQ15 | El programa guarda en la base de datos H2 el historial de cada mano con las cartas comunitarias, las acciones realizadas, el valor del bote y los ganadores | @Valerie-23, @JuanS-8 |
@@ -21,6 +21,8 @@
 | RQ17 | El programa permite generar un reporte de estadísticas del jugador con el total de manos jugadas, manos ganadas y el máximo de fichas alcanzado | @Valerie-23, @JuanS-8 |
 | RQ18 | El programa muestra en pantalla cada acción realizada por los jugadores (humano y bots) en el orden en que ocurre, junto con el resultado de la mano | @Valerie-23, @JuanS-8 |
 | RQ19 | El programa permite al jugador humano salir de la partida al terminar una mano, con la opción de guardarla antes de salir | @Valerie-23, @JuanS-8 |
+| RQ20 | El programa permite al jugador humano elegir su acción mediante botones, habilitando solo los de las acciones válidas y permitiendo elegir el monto de la apuesta | @Valerie-23, @JuanS-8 |
+| RQ21 | El programa reproduce sonidos al barajar, repartir las cartas, apostar fichas y ganar un bote | @Valerie-23, @JuanS-8 |
 
 # Requerimientos No Funcionales
 
@@ -42,4 +44,6 @@
 | RNF14 | El programa permite agregar nuevas estrategias de bots o una nueva interfaz gráfica sin modificar la lógica principal del juego | @Valerie-23, @JuanS-8 |
 | RNF15 | Un error de conexión o escritura en la base de datos no detiene la partida; el programa informa el error al usuario | @Valerie-23, @JuanS-8 |
 | RNF16 | El código fuente y la documentación (requerimientos y diagramas UML) se gestionan en un repositorio de GitHub con control de versiones | @Valerie-23, @JuanS-8 |
+| RNF17 | La interfaz gráfica se construye con Java Swing sin librerías externas, y los sonidos se generan con javax.sound sin usar archivos de audio. Si el equipo no tiene salida de sonido, el juego continúa sin sonido | @Valerie-23, @JuanS-8 |
+| RNF18 | El programa permite cambiar entre la vista gráfica y la vista por consola sin modificar la lógica del juego | @Valerie-23, @JuanS-8 |
 
